@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Advent Cabin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Your Advent Cabin</h1>
+        <p>Add something you learned to the tree!</p>
+        
+        <div class="tree" aria-label="Christmas Tree">
+            <div class="star" aria-hidden="true">★</div>
+            <div class="layer one"></div>
+            <div class="layer two"></div>
+            <div class="layer three"></div>
+            <div id="ornaments"></div>
+            <div class="trunk"></div>
+        </div>
+
+        <form id="advent-form">
+            <input id="thought" maxlength="36" placeholder="I learned..." required>
+            <button class="add" type="submit">Hang it on the tree!</button>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
